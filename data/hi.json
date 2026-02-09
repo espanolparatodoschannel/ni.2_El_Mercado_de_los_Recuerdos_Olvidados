@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "titulo_historia": "भाषाई विश्लेषण",
+    "autor": "Usuario",
+    "fecha": "2026-02-08"
+  },
+  "titulo": "भाषाई विश्लेषण",
+  "conectores_logicos": [
+    {
+      "termino": "अचानक",
+      "explicacion": "कहानी में अचानक या अनपेक्षित बदलाव को दर्शाता है।",
+      "ejemplo": "अचानक, कंक्रीट की दीवारें गायब हो गईं।"
+    },
+    {
+      "termino": "उदाहरण के लिए",
+      "explicacion": "किसी बात को समझाने के लिए एक उदाहरण पेश करता है।",
+      "ejemplo": "उदाहरण के लिए, इस नीले शीशी में पहली बार समुद्र देखने की अनुभूति है।"
+    },
+    {
+      "termino": "लेकिन",
+      "explicacion": "दो विचारों के बीच विरोध या अंतर को व्यक्त करता है।",
+      "ejemplo": "वह एक सुंदर सपना था, लेकिन अब मैं उसे नहीं चाहती थी।"
+    },
+    {
+      "termino": "कुछ देर बाद",
+      "explicacion": "समय के क्रम को दिखाता है, यह बताता है कि एक घटना के बाद कुछ हुआ।",
+      "ejemplo": "कुछ देर बाद, एक सफेद रोशनी ने बर्तन को भर दिया।"
+    },
+    {
+      "termino": "कभी-कभी",
+      "explicacion": "एक सामान्य बात या ऐसा विचार पेश करता है जो हमेशा नहीं होता।",
+      "ejemplo": "कभी-कभी, आगे बढ़ने के लिए जो चीज़ अब हमारी नहीं रही, उसे छोड़ देना ज़रूरी होता है।"
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "चल रही थी",
+      "explicacion": "भूतकाल का एक क्रिया रूप जो अतीत में जारी क्रिया का वर्णन करता है।",
+      "ejemplo": "ऐलेना एक तंग गली में चल रही थी।"
+    },
+    {
+      "termino": "गायब हो गईं",
+      "explicacion": "भूतकाल का एक क्रिया रूप जो अतीत में पूरी हुई क्रिया को दर्शाता है।",
+      "ejemplo": "कंक्रीट की दीवारें गायब हो गईं।"
+    },
+    {
+      "termino": "प्रदर्शित कर रहे थे",
+      "explicacion": "भूतकाल का एक क्रिया रूप जो अतीत में आदतन या जारी क्रिया का वर्णन करता है।",
+      "ejemplo": "विक्रेता पारदर्शी शीशियाँ प्रदर्शित कर रहे थे।"
+    },
+    {
+      "termino": "जवाब दिया",
+      "explicacion": "भूतकाल का एक क्रिया रूप जो संवाद में एक निश्चित क्रिया को दर्शाता है।",
+      "ejemplo": "\"मुझे यकीन नहीं है,\" ऐलेना ने उत्सुकता से जवाब दिया।"
+    },
+    {
+      "termino": "ध्यान से देखा",
+      "explicacion": "भूतकाल का एक क्रिया रूप जो ध्यान से देखने की क्रिया को दर्शाता है।",
+      "ejemplo": "ऐलेना ने शीशी को ध्यान से देखा।"
+    },
+    {
+      "termino": "याद आया",
+      "explicacion": "भूतकाल का एक क्रिया रूप जो किसी चीज़ को याद करने की मानसिक क्रिया को व्यक्त करता है।",
+      "ejemplo": "ऐलेना को बचपन से आने वाला एक सपना याद आया।"
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "तंग",
+      "explicacion": "किसी चीज़ की कम चौड़ाई या जगह का वर्णन करता है।",
+      "ejemplo": "एक तंग गली"
+    },
+    {
+      "termino": "पारदर्शी",
+      "explicacion": "इंगित करता है कि कोई चीज़ उसके आर-पार देखने देती है, बिना धुंधलापन के।",
+      "ejemplo": "पारदर्शी शीशियाँ"
+    },
+    {
+      "termino": "बेदाग",
+      "explicacion": "किसी परफेक्ट, बिना दोष या धब्बे वाली चीज़ का वर्णन करता है।",
+      "ejemplo": "एक बेदाग ग्रे सूट"
+    },
+    {
+      "termino": "असामान्य",
+      "explicacion": "किसी ऐसी चीज़ की ओर इशारा करता है जो आम नहीं है या अजीब लगती है।",
+      "ejemplo": "उसकी आँखों में एक असामान्य चमक थी।"
+    },
+    {
+      "termino": "सुंदर",
+      "explicacion": "सुंदरता या देखने या महसूस करने में सुखद गुण को व्यक्त करता है।",
+      "ejemplo": "एक सुंदर सपना"
+    },
+    {
+      "termino": "हल्की",
+      "explicacion": "राहत या वज़न की कमी की अनुभूति का वर्णन करता है, शारीरिक या भावनात्मक रूप से।",
+      "ejemplo": "खुद को और हल्का महसूस करते हुए"
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "गली",
+      "explicacion": "तंग सड़क, आमतौर पर इमारतों के बीच।",
+      "ejemplo": "ऐलेना एक तंग गली में चल रही थी।"
+    },
+    {
+      "termino": "बाज़ार",
+      "explicacion": "वह स्थान जहाँ सामान खरीदे और बेचे जाते हैं।",
+      "ejemplo": "यादों के बाज़ार में आपका स्वागत है।"
+    },
+    {
+      "termino": "यादें",
+      "explicacion": "अतीत की स्मृतियाँ या मानसिक तस्वीरें।",
+      "ejemplo": "भूली हुई यादों का बाज़ार।"
+    },
+    {
+      "termino": "शीशियाँ",
+      "explicacion": "काँच या ऐसे ही पदार्थ के बने बर्तन, आमतौर पर ढक्कन वाले।",
+      "ejemplo": "विक्रेता पारदर्शी शीशियाँ प्रदर्शित कर रहे थे।"
+    },
+    {
+      "termino": "विक्रेता",
+      "explicacion": "वह व्यक्ति जो पैसे के बदले सामान या सेवाएँ देता है।",
+      "ejemplo": "एक जवान आदमी ने कहा जिसने एक बेदाग ग्रे सूट पहना हुआ था।"
+    },
+    {
+      "termino": "सपना",
+      "explicacion": "नींद के दौरान आने वाली तस्वीरें या विचार, या कोई तीव्र इच्छा।",
+      "ejemplo": "ऐलेना को एक बार-बार आने वाला सपना याद आया।"
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "छोड़ देना / जाने देना",
+      "explicacion": "किसी चीज़ को, खासकर भावनाओं या यादों को, छोड़ना या मुक्त करना।",
+      "ejemplo": "उसने फैसला किया कि अब उसे जाने देने का वक्त आ गया है।"
+    },
+    {
+      "termino": "जगह बनाना",
+      "explicacion": "नई चीज़ के लिए स्थान बनाना या उसे आने देना।",
+      "ejemplo": "अनपेक्षित के लिए जगह बनाना।"
+    },
+    {
+      "termino": "हल्का महसूस करना",
+      "explicacion": "भावनात्मक राहत या मानसिक बोझ कम होने का अनुभव करना।",
+      "ejemplo": "ऐलेना बाज़ार से निकली और खुद को और हल्का महसूस करने लगी।"
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "दृश्यों और माहौल का वर्णन",
+      "explicacion": "स्थानों को चित्रित करने और खास माहौल बनाने के लिए विस्तृत भाषा का इस्तेमाल किया जाता है।",
+      "ejemplo": "उसके सामने तैरती छोटी-छोटी रोशनियों से जगमगाता एक चौक खुल गया।"
+    },
+    {
+      "termino": "संवाद में जानकारी का आदान-प्रदान और सवाल",
+      "explicacion": "बातचीत में पूछने, जवाब देने और जानकारी साझा करने के लिए बोलने के मौके दिए जाते हैं।",
+      "ejemplo": "\"क्या यहाँ सच में यादें बेची जाती हैं?\" \"हाँ,\" विक्रेता ने समझाया।"
+    },
+    {
+      "termino": "व्यक्तिगत विचारों और निष्कर्षों की अभिव्यक्ति",
+      "explicacion": "आंतरिक विचार या नैतिक शिक्षाएँ पेश की जाती हैं जो किसी अनुभव को सारांशित करती हैं।",
+      "ejemplo": "कभी-कभी, आगे बढ़ने के लिए जो चीज़ अब हमारी नहीं रही, उसे छोड़ देना ज़रूरी होता है।"
+    }
+  ],
+  "palabras_clave": [
+    "गली",
+    "बाज़ार",
+    "यादें",
+    "शीशियाँ",
+    "विक्रेता",
+    "स्मृतियाँ",
+    "सपना",
+    "अदला-बदली",
+    "कौशल",
+    "भाषाएँ",
+    "धाराप्रवाहिता",
+    "भ्रम",
+    "थकान",
+    "कहानियाँ",
+    "अनपेक्षित",
+    "चौक",
+    "रोशनियाँ",
+    "ताक",
+    "अनुभूति",
+    "मालिक"
+  ],
+  "narrativa": "El Mercado de los Recuerdos Olvidados\nElena caminaba por un callejón estrecho que no aparecía en ninguna aplicación de mapas de su teléfono inteligente. De repente, las paredes de concreto desaparecieron y frente a ella se abrió una plaza iluminada por pequeñas luces flotantes. No era un mercado común. Aquí no se vendían frutas, ropa ni artículos electrónicos. En los estantes de cristal, los vendedores exhibían frascos transparentes que brillaban con diferentes intensidades.\n—Bienvenida al Mercado de los Recuerdos —dijo un hombre joven que vestía un traje gris impecable—. ¿Buscas algo específico o solo vienes a explorar?\nElena se acercó al mostrador. El hombre parecía un empleado de una oficina moderna, pero sus ojos tenían un brillo inusual.\n—No estoy segura —respondió Elena con curiosidad—. ¿Realmente venden recuerdos aquí?\n—Así es —explicó el vendedor—. Personas de todo el mundo vienen a dejar sus memorias. Algunos quieren olvidar un momento triste; otros, simplemente necesitan espacio para experiencias nuevas. Por ejemplo, este frasco azul contiene la sensación de ver el mar por primera vez. Es uno de nuestros productos más populares.\nElena observó el frasco. Dentro, una luz suave se movía como una ola.\n—¿Y qué pasa si alguien quiere recuperar un recuerdo que vendió? —preguntó ella.\n—Eso es más difícil —respondió el hombre seriamente—. Una vez que vendes una memoria, dejas de ser su dueño. Pero también aceptamos intercambios. Si tienes un sueño interesante que ya no necesites, puedes llevarte un recuerdo ajeno.\nElena recordó un sueño recurrente que tenía desde niña: una ciudad de cristal bajo el hielo. Era un sueño hermoso, pero ya no lo quería. Decidió que era el momento de dejarlo ir. El vendedor tomó un frasco vacío y le pidió a Elena que cerrara los ojos y se concentrara en la imagen de la ciudad. Después de unos segundos, una luz blanca llenó el recipiente.\n—Un intercambio justo —dijo el vendedor, entregándole a cambio un frasco pequeño de color dorado—. Este contiene la habilidad de hablar tres idiomas con fluidez durante una semana. Es una edición limitada.\nElena salió del mercado sintiéndose más ligera. Al regresar a la calle principal de la ciudad, los edificios modernos y el ruido de los autos parecían diferentes. Miró el frasco dorado en su mano y sonrió. No sabía si aquel lugar era real o una ilusión producida por el cansancio del trabajo, pero sentía que su mente estaba lista para crear nuevas historias. A veces, para avanzar, es necesario soltar lo que ya no nos pertenece y abrir espacio para lo inesperado."
+}

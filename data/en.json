@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "titulo_historia": "Linguistic Analysis",
+    "autor": "Usuario",
+    "fecha": "2026-02-08"
+  },
+  "titulo": "Linguistic Analysis",
+  "conectores_logicos": [
+    {
+      "termino": "Suddenly",
+      "explicacion": "Indicates a sudden or unexpected change in the narrative.",
+      "ejemplo": "Suddenly, the concrete walls disappeared."
+    },
+    {
+      "termino": "For example",
+      "explicacion": "Introduces an example to illustrate an idea.",
+      "ejemplo": "For example, this blue jar contains the feeling of seeing the ocean for the first time."
+    },
+    {
+      "termino": "But",
+      "explicacion": "Expresses contrast or opposition between two ideas.",
+      "ejemplo": "It was a beautiful dream, but she didn't want it anymore."
+    },
+    {
+      "termino": "After",
+      "explicacion": "Indicates a temporal sequence, showing that something happens following an event.",
+      "ejemplo": "After a few seconds, a white light filled the container."
+    },
+    {
+      "termino": "Sometimes",
+      "explicacion": "Introduces a generalization or an idea that doesn't always happen.",
+      "ejemplo": "Sometimes, to move forward, you need to let go of what no longer belongs to you."
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "was walking",
+      "explicacion": "Verb in the imperfect past tense describing a continuous action in the past.",
+      "ejemplo": "Elena was walking down a narrow alley."
+    },
+    {
+      "termino": "disappeared",
+      "explicacion": "Verb in the simple past tense indicating a completed action in the past.",
+      "ejemplo": "the concrete walls disappeared."
+    },
+    {
+      "termino": "were displaying",
+      "explicacion": "Verb in the imperfect past tense describing a habitual or continuous action in the past.",
+      "ejemplo": "the vendors were displaying transparent jars."
+    },
+    {
+      "termino": "replied",
+      "explicacion": "Verb in the simple past tense indicating a specific action in a dialogue.",
+      "ejemplo": "\"I'm not sure,\" replied Elena curiously."
+    },
+    {
+      "termino": "observed",
+      "explicacion": "Verb in the simple past tense denoting the action of looking attentively.",
+      "ejemplo": "Elena observed the jar."
+    },
+    {
+      "termino": "remembered",
+      "explicacion": "Verb in the simple past tense expressing the mental action of bringing something to memory.",
+      "ejemplo": "Elena remembered a recurring dream she'd had since childhood."
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "narrow",
+      "explicacion": "Describes something with little width or space.",
+      "ejemplo": "a narrow alley"
+    },
+    {
+      "termino": "transparent",
+      "explicacion": "Indicates that something allows you to see through it, without opacity.",
+      "ejemplo": "transparent jars"
+    },
+    {
+      "termino": "impeccable",
+      "explicacion": "Describes something perfect, without defects or stains.",
+      "ejemplo": "an impeccable gray suit"
+    },
+    {
+      "termino": "unusual",
+      "explicacion": "Refers to something that is not common or seems strange.",
+      "ejemplo": "his eyes had an unusual shine"
+    },
+    {
+      "termino": "beautiful",
+      "explicacion": "Expresses beauty or a quality pleasant to the sight or feeling.",
+      "ejemplo": "a beautiful dream"
+    },
+    {
+      "termino": "lighter",
+      "explicacion": "Describes a feeling of relief or lack of weight, both physical and emotional.",
+      "ejemplo": "feeling lighter"
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "alley",
+      "explicacion": "A narrow street, usually between buildings.",
+      "ejemplo": "Elena was walking down a narrow alley."
+    },
+    {
+      "termino": "market",
+      "explicacion": "A place where products are bought and sold.",
+      "ejemplo": "Welcome to the Market of Memories."
+    },
+    {
+      "termino": "memories",
+      "explicacion": "Recollections or mental images from the past.",
+      "ejemplo": "The Market of Forgotten Memories."
+    },
+    {
+      "termino": "jars",
+      "explicacion": "Containers made of glass or similar, usually with a lid.",
+      "ejemplo": "the vendors were displaying transparent jars."
+    },
+    {
+      "termino": "vendor",
+      "explicacion": "A person who offers products or services in exchange for money.",
+      "ejemplo": "said a young man wearing an impeccable gray suit."
+    },
+    {
+      "termino": "dream",
+      "explicacion": "Images or thoughts that occur during sleep, or an intense desire.",
+      "ejemplo": "Elena remembered a recurring dream."
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "let go",
+      "explicacion": "To release or free something, especially emotions or memories.",
+      "ejemplo": "She decided it was time to let it go."
+    },
+    {
+      "termino": "make room",
+      "explicacion": "To create space or allow the entry of something new.",
+      "ejemplo": "make room for the unexpected."
+    },
+    {
+      "termino": "feel lighter",
+      "explicacion": "To experience emotional relief or less mental burden.",
+      "ejemplo": "Elena left the market feeling lighter."
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "Description of settings and atmospheres",
+      "explicacion": "Detailed language is used to paint places and create a specific ambiance.",
+      "ejemplo": "in front of her opened a plaza illuminated by small floating lights."
+    },
+    {
+      "termino": "Exchange of information and questions in a dialogue",
+      "explicacion": "Turns of speech are used to ask, answer, and share information in a conversation.",
+      "ejemplo": "\"Do you really sell memories here?\" \"That's right,\" explained the vendor."
+    },
+    {
+      "termino": "Expression of personal reflections and conclusions",
+      "explicacion": "Internal thoughts or morals that summarize an experience are conveyed.",
+      "ejemplo": "Sometimes, to move forward, you need to let go of what no longer belongs to you."
+    }
+  ],
+  "palabras_clave": [
+    "alley",
+    "market",
+    "memories",
+    "jars",
+    "vendor",
+    "memories",
+    "dream",
+    "exchange",
+    "ability",
+    "languages",
+    "fluency",
+    "illusion",
+    "tiredness",
+    "stories",
+    "unexpected",
+    "plaza",
+    "lights",
+    "shelves",
+    "sensation",
+    "owner"
+  ],
+  "narrativa": "El Mercado de los Recuerdos Olvidados\nElena caminaba por un callejón estrecho que no aparecía en ninguna aplicación de mapas de su teléfono inteligente. De repente, las paredes de concreto desaparecieron y frente a ella se abrió una plaza iluminada por pequeñas luces flotantes. No era un mercado común. Aquí no se vendían frutas, ropa ni artículos electrónicos. En los estantes de cristal, los vendedores exhibían frascos transparentes que brillaban con diferentes intensidades.\n—Bienvenida al Mercado de los Recuerdos —dijo un hombre joven que vestía un traje gris impecable—. ¿Buscas algo específico o solo vienes a explorar?\nElena se acercó al mostrador. El hombre parecía un empleado de una oficina moderna, pero sus ojos tenían un brillo inusual.\n—No estoy segura —respondió Elena con curiosidad—. ¿Realmente venden recuerdos aquí?\n—Así es —explicó el vendedor—. Personas de todo el mundo vienen a dejar sus memorias. Algunos quieren olvidar un momento triste; otros, simplemente necesitan espacio para experiencias nuevas. Por ejemplo, este frasco azul contiene la sensación de ver el mar por primera vez. Es uno de nuestros productos más populares.\nElena observó el frasco. Dentro, una luz suave se movía como una ola.\n—¿Y qué pasa si alguien quiere recuperar un recuerdo que vendió? —preguntó ella.\n—Eso es más difícil —respondió el hombre seriamente—. Una vez que vendes una memoria, dejas de ser su dueño. Pero también aceptamos intercambios. Si tienes un sueño interesante que ya no necesites, puedes llevarte un recuerdo ajeno.\nElena recordó un sueño recurrente que tenía desde niña: una ciudad de cristal bajo el hielo. Era un sueño hermoso, pero ya no lo quería. Decidió que era el momento de dejarlo ir. El vendedor tomó un frasco vacío y le pidió a Elena que cerrara los ojos y se concentrara en la imagen de la ciudad. Después de unos segundos, una luz blanca llenó el recipiente.\n—Un intercambio justo —dijo el vendedor, entregándole a cambio un frasco pequeño de color dorado—. Este contiene la habilidad de hablar tres idiomas con fluidez durante una semana. Es una edición limitada.\nElena salió del mercado sintiéndose más ligera. Al regresar a la calle principal de la ciudad, los edificios modernos y el ruido de los autos parecían diferentes. Miró el frasco dorado en su mano y sonrió. No sabía si aquel lugar era real o una ilusión producida por el cansancio del trabajo, pero sentía que su mente estaba lista para crear nuevas historias. A veces, para avanzar, es necesario soltar lo que ya no nos pertenece y abrir espacio para lo inesperado."
+}

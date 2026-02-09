@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "titulo_historia": "Анализ языка",
+    "autor": "Usuario",
+    "fecha": "2026-02-08"
+  },
+  "titulo": "Анализ языка",
+  "conectores_logicos": [
+    {
+      "termino": "Вдруг",
+      "explicacion": "Указывает на резкое или неожиданное изменение в повествовании.",
+      "ejemplo": "Вдруг бетонные стены исчезли."
+    },
+    {
+      "termino": "Например",
+      "explicacion": "Вводит пример, иллюстрирующий идею.",
+      "ejemplo": "Например, в этой синей банке — ощущение от первой встречи с морем."
+    },
+    {
+      "termino": "Но",
+      "explicacion": "Выражает противопоставление или контраст между двумя идеями.",
+      "ejemplo": "Это был красивый сон, но он ей больше не был нужен."
+    },
+    {
+      "termino": "После",
+      "explicacion": "Обозначает временную последовательность, указывая, что что-то происходит следом за событием.",
+      "ejemplo": "Через несколько секунд белый свет наполнил сосуд."
+    },
+    {
+      "termino": "Иногда",
+      "explicacion": "Вводит обобщение или идею, которая происходит не всегда.",
+      "ejemplo": "Иногда, чтобы двигаться вперёд, нужно отпустить то, что нам больше не принадлежит."
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "шла",
+      "explicacion": "Глагол в прошедшем времени несовершенного вида, описывающий продолжительное действие в прошлом.",
+      "ejemplo": "Елена шла по узкому переулку."
+    },
+    {
+      "termino": "исчезли",
+      "explicacion": "Глагол в прошедшем времени совершенного вида, обозначающий завершённое действие в прошлом.",
+      "ejemplo": "бетонные стены исчезли."
+    },
+    {
+      "termino": "выставляли",
+      "explicacion": "Глагол в прошедшем времени несовершенного вида, описывающий привычное или продолжительное действие в прошлом.",
+      "ejemplo": "продавцы выставляли прозрачные банки."
+    },
+    {
+      "termino": "ответила",
+      "explicacion": "Глагол в прошедшем времени совершенного вида, обозначающий единичное действие в диалоге.",
+      "ejemplo": "— Я не уверена, — с любопытством ответила Елена."
+    },
+    {
+      "termino": "рассмотрела",
+      "explicacion": "Глагол в прошедшем времени совершенного вида, обозначающий действие внимательного рассматривания.",
+      "ejemplo": "Елена рассмотрела банку."
+    },
+    {
+      "termino": "вспомнила",
+      "explicacion": "Глагол в прошедшем времени совершенного вида, выражающий действие появления воспоминания.",
+      "ejemplo": "Елена вспомнила повторяющийся сон из детства."
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "узкий",
+      "explicacion": "Описывает что-то с малой шириной или пространством.",
+      "ejemplo": "узкий переулок"
+    },
+    {
+      "termino": "прозрачные",
+      "explicacion": "Указывает, что через предмет можно видеть, он не мутный.",
+      "ejemplo": "прозрачные банки"
+    },
+    {
+      "termino": "безупречный",
+      "explicacion": "Описывает что-то идеальное, без изъянов или пятен.",
+      "ejemplo": "безупречный серый костюм"
+    },
+    {
+      "termino": "необычный",
+      "explicacion": "Относится к чему-то, что не является обычным или кажется странным.",
+      "ejemplo": "в его глазах был необычный блеск"
+    },
+    {
+      "termino": "красивый",
+      "explicacion": "Выражает красоту или приятное качество для зрения или чувств.",
+      "ejemplo": "красивый сон"
+    },
+    {
+      "termino": "лёгкой",
+      "explicacion": "Описывает чувство облегчения или отсутствия тяжести, как физической, так и эмоциональной.",
+      "ejemplo": "чувствуя себя более лёгкой"
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "переулок",
+      "explicacion": "Узкая улица, обычно между зданиями.",
+      "ejemplo": "Елена шла по узкому переулку."
+    },
+    {
+      "termino": "рынок",
+      "explicacion": "Место, где покупают и продают товары.",
+      "ejemplo": "Добро пожаловать на Рынок Воспоминаний."
+    },
+    {
+      "termino": "воспоминания",
+      "explicacion": "Память или мысленные образы прошлого.",
+      "ejemplo": "Рынок Забытых Воспоминаний."
+    },
+    {
+      "termino": "банки",
+      "explicacion": "Сосуды из стекла или подобного материала, обычно с крышкой.",
+      "ejemplo": "продавцы выставляли прозрачные банки."
+    },
+    {
+      "termino": "продавец",
+      "explicacion": "Человек, предлагающий товары или услуги за деньги.",
+      "ejemplo": "сказал молодой человек в безупречном сером костюме."
+    },
+    {
+      "termino": "сон",
+      "explicacion": "Образы или мысли, возникающие во время сна, или сильное желание.",
+      "ejemplo": "Елена вспомнила повторяющийся сон."
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "отпустить",
+      "explicacion": "Отказаться или освободиться от чего-либо, особенно эмоций или воспоминаний.",
+      "ejemplo": "Она решила, что пришло время отпустить его."
+    },
+    {
+      "termino": "освободить место",
+      "explicacion": "Освободить пространство или позволить чему-то новому войти.",
+      "ejemplo": "освободить место для неожиданного."
+    },
+    {
+      "termino": "почувствовать облегчение",
+      "explicacion": "Испытать эмоциональное облегчение или уменьшение умственной нагрузки.",
+      "ejemplo": "Елена вышла с рынка, чувствуя облегчение."
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "Описание сцен и атмосферы",
+      "explicacion": "Используется детализированный язык для изображения мест и создания определённой атмосферы.",
+      "ejemplo": "перед ней открылась площадь, освещённая парящими огоньками."
+    },
+    {
+      "termino": "Обмен информацией и вопросы в диалоге",
+      "explicacion": "Используются реплики, чтобы спрашивать, отвечать и делиться данными в разговоре.",
+      "ejemplo": "— Вы правда продаёте здесь воспоминания? — Именно так, — объяснил продавец."
+    },
+    {
+      "termino": "Выражение личных размышлений и выводов",
+      "explicacion": "Передаются внутренние мысли или мораль, подводящая итог опыту.",
+      "ejemplo": "Иногда, чтобы двигаться вперёд, нужно отпустить то, что нам больше не принадлежит."
+    }
+  ],
+  "palabras_clave": [
+    "переулок",
+    "рынок",
+    "воспоминания",
+    "банки",
+    "продавец",
+    "память",
+    "сон",
+    "обмен",
+    "умение",
+    "языки",
+    "беглость",
+    "иллюзия",
+    "усталость",
+    "истории",
+    "неожиданное",
+    "площадь",
+    "огни",
+    "полки",
+    "ощущение",
+    "хозяин"
+  ],
+  "narrativa": "El Mercado de los Recuerdos Olvidados\nElena caminaba por un callejón estrecho que no aparecía en ninguna aplicación de mapas de su teléfono inteligente. De repente, las paredes de concreto desaparecieron y frente a ella se abrió una plaza iluminada por pequeñas luces flotantes. No era un mercado común. Aquí no se vendían frutas, ropa ni artículos electrónicos. En los estantes de cristal, los vendedores exhibían frascos transparentes que brillaban con diferentes intensidades.\n—Bienvenida al Mercado de los Recuerdos —dijo un hombre joven que vestía un traje gris impecable—. ¿Buscas algo específico o solo vienes a explorar?\nElena se acercó al mostrador. El hombre parecía un empleado de una oficina moderna, pero sus ojos tenían un brillo inusual.\n—No estoy segura —respondió Elena con curiosidad—. ¿Realmente venden recuerdos aquí?\n—Así es —explicó el vendedor—. Personas de todo el mundo vienen a dejar sus memorias. Algunos quieren olvidar un momento triste; otros, simplemente necesitan espacio para experiencias nuevas. Por ejemplo, este frasco azul contiene la sensación de ver el mar por primera vez. Es uno de nuestros productos más populares.\nElena observó el frasco. Dentro, una luz suave se movía como una ola.\n—¿Y qué pasa si alguien quiere recuperar un recuerdo que vendió? —preguntó ella.\n—Eso es más difícil —respondió el hombre seriamente—. Una vez que vendes una memoria, dejas de ser su dueño. Pero también aceptamos intercambios. Si tienes un sueño interesante que ya no necesites, puedes llevarte un recuerdo ajeno.\nElena recordó un sueño recurrente que tenía desde niña: una ciudad de cristal bajo el hielo. Era un sueño hermoso, pero ya no lo quería. Decidió que era el momento de dejarlo ir. El vendedor tomó un frasco vacío y le pidió a Elena que cerrara los ojos y se concentrara en la imagen de la ciudad. Después de unos segundos, una luz blanca llenó el recipiente.\n—Un intercambio justo —dijo el vendedor, entregándole a cambio un frasco pequeño de color dorado—. Este contiene la habilidad de hablar tres idiomas con fluidez durante una semana. Es una edición limitada.\nElena salió del mercado sintiéndose más ligera. Al regresar a la calle principal de la ciudad, los edificios modernos y el ruido de los autos parecían diferentes. Miró el frasco dorado en su mano y sonrió. No sabía si aquel lugar era real o una ilusión producida por el cansancio del trabajo, pero sentía que su mente estaba lista para crear nuevas historias. A veces, para avanzar, es necesario soltar lo que ya no nos pertenece y abrir espacio para lo inesperado."
+}

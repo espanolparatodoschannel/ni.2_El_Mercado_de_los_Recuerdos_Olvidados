@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "titulo_historia": "Análise Linguística",
+    "autor": "Usuario",
+    "fecha": "2026-02-08"
+  },
+  "titulo": "Análise Linguística",
+  "conectores_logicos": [
+    {
+      "termino": "De repente",
+      "explicacion": "Indica uma mudança brusca ou inesperada na narração.",
+      "ejemplo": "De repente, as paredes de concreto desapareceram."
+    },
+    {
+      "termino": "Por exemplo",
+      "explicacion": "Introduz um exemplo para ilustrar uma ideia.",
+      "ejemplo": "Por exemplo, este frasco azul contém a sensação de ver o mar pela primeira vez."
+    },
+    {
+      "termino": "Mas",
+      "explicacion": "Expressa contraste ou oposição entre duas ideias.",
+      "ejemplo": "Era um sonho lindo, mas ela não queria mais ele."
+    },
+    {
+      "termino": "Depois de",
+      "explicacion": "Indica uma sequência temporal, mostrando que algo acontece após um evento.",
+      "ejemplo": "Depois de alguns segundos, uma luz branca encheu o recipiente."
+    },
+    {
+      "termino": "Às vezes",
+      "explicacion": "Introduz uma generalização ou uma ideia que não acontece sempre.",
+      "ejemplo": "Às vezes, para avançar, é preciso soltar o que já não nos pertence."
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "andava",
+      "explicacion": "Verbo no pretérito imperfeito que descreve uma ação contínua no passado.",
+      "ejemplo": "Elena andava por um beco estreito."
+    },
+    {
+      "termino": "desapareceram",
+      "explicacion": "Verbo no pretérito perfeito que indica uma ação concluída no passado.",
+      "ejemplo": "as paredes de concreto desapareceram."
+    },
+    {
+      "termino": "exibiam",
+      "explicacion": "Verbo no pretérito imperfeito que descreve uma ação habitual ou contínua no passado.",
+      "ejemplo": "os vendedores exibiam frascos transparentes."
+    },
+    {
+      "termino": "respondeu",
+      "explicacion": "Verbo no pretérito perfeito que indica uma ação pontual em um diálogo.",
+      "ejemplo": "—Não tenho certeza —respondeu Elena com curiosidade."
+    },
+    {
+      "termino": "observou",
+      "explicacion": "Verbo no pretérito perfeito que denota uma ação de olhar com atenção.",
+      "ejemplo": "Elena observou o frasco."
+    },
+    {
+      "termino": "lembrou-se",
+      "explicacion": "Verbo no pretérito perfeito que expressa uma ação mental de trazer algo à memória.",
+      "ejemplo": "Elena lembrou-se de um sonho recorrente que tinha desde criança."
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "estreito",
+      "explicacion": "Descreve algo com pouca largura ou espaço.",
+      "ejemplo": "um beco estreito"
+    },
+    {
+      "termino": "transparentes",
+      "explicacion": "Indica que algo permite ver através dele, sem opacidade.",
+      "ejemplo": "frascos transparentes"
+    },
+    {
+      "termino": "impecável",
+      "explicacion": "Descreve algo perfeito, sem defeitos ou manchas.",
+      "ejemplo": "um terno cinza impecável"
+    },
+    {
+      "termino": "incomum",
+      "explicacion": "Refere-se a algo que não é comum ou que parece estranho.",
+      "ejemplo": "seus olhos tinham um brilho incomum"
+    },
+    {
+      "termino": "lindo",
+      "explicacion": "Expressa beleza ou uma qualidade agradável à vista ou ao sentimento.",
+      "ejemplo": "um sonho lindo"
+    },
+    {
+      "termino": "mais leve",
+      "explicacion": "Descreve uma sensação de alívio ou falta de peso, tanto físico quanto emocional.",
+      "ejemplo": "se sentindo mais leve"
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "beco",
+      "explicacion": "Rua estreita, geralmente entre prédios.",
+      "ejemplo": "Elena andava por um beco estreito."
+    },
+    {
+      "termino": "mercado",
+      "explicacion": "Lugar onde se compram e vendem produtos.",
+      "ejemplo": "Bem-vinda ao Mercado das Memórias."
+    },
+    {
+      "termino": "lembranças",
+      "explicacion": "Memórias ou imagens mentais do passado.",
+      "ejemplo": "O Mercado das Lembranças Esquecidas."
+    },
+    {
+      "termino": "frascos",
+      "explicacion": "Recipientes de vidro ou similar, geralmente com tampa.",
+      "ejemplo": "os vendedores exibiam frascos transparentes."
+    },
+    {
+      "termino": "vendedor",
+      "explicacion": "Pessoa que oferece produtos ou serviços em troca de dinheiro.",
+      "ejemplo": "disse um homem jovem que vestia um terno cinza impecável."
+    },
+    {
+      "termino": "sonho",
+      "explicacion": "Imagens ou pensamentos que ocorrem durante o sono, ou um desejo intenso.",
+      "ejemplo": "Elena lembrou-se de um sonho recorrente."
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "deixar ir",
+      "explicacion": "Soltar ou liberar algo, especialmente emoções ou lembranças.",
+      "ejemplo": "Decidiu que era o momento de deixá-lo ir."
+    },
+    {
+      "termino": "abrir espaço",
+      "explicacion": "Fazer lugar ou permitir a entrada de algo novo.",
+      "ejemplo": "abrir espaço para o inesperado."
+    },
+    {
+      "termino": "se sentir mais leve",
+      "explicacion": "Experimentar alívio emocional ou menos carga mental.",
+      "ejemplo": "Elena saiu do mercado se sentindo mais leve."
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "Descrição de cenários e atmosferas",
+      "explicacion": "Usa-se linguagem detalhada para pintar lugares e criar um ambiente específico.",
+      "ejemplo": "diante dela se abriu uma praça iluminada por pequenas luzes flutuantes."
+    },
+    {
+      "termino": "Intercâmbio de informação e perguntas em um diálogo",
+      "explicacion": "Usam-se turnos de fala para perguntar, responder e compartilhar informações em uma conversa.",
+      "ejemplo": "—Realmente vendem lembranças aqui? —É isso mesmo —explicou o vendedor."
+    },
+    {
+      "termino": "Expressão de reflexões e conclusões pessoais",
+      "explicacion": "Transmitem-se pensamentos internos ou lições que resumem uma experiência.",
+      "ejemplo": "Às vezes, para avançar, é preciso soltar o que já não nos pertence."
+    }
+  ],
+  "palabras_clave": [
+    "beco",
+    "mercado",
+    "lembranças",
+    "frascos",
+    "vendedor",
+    "memórias",
+    "sonho",
+    "troca",
+    "habilidade",
+    "idiomas",
+    "fluência",
+    "ilusão",
+    "cansaço",
+    "histórias",
+    "inesperado",
+    "praça",
+    "luzes",
+    "prateleiras",
+    "sensação",
+    "dono"
+  ],
+  "narrativa": "El Mercado de los Recuerdos Olvidados\nElena caminaba por un callejón estrecho que no aparecía en ninguna aplicación de mapas de su teléfono inteligente. De repente, las paredes de concreto desaparecieron y frente a ella se abrió una plaza iluminada por pequeñas luces flotantes. No era un mercado común. Aquí no se vendían frutas, ropa ni artículos electrónicos. En los estantes de cristal, los vendedores exhibían frascos transparentes que brillaban con diferentes intensidades.\n—Bienvenida al Mercado de los Recuerdos —dijo un hombre joven que vestía un traje gris impecable—. ¿Buscas algo específico o solo vienes a explorar?\nElena se acercó al mostrador. El hombre parecía un empleado de una oficina moderna, pero sus ojos tenían un brillo inusual.\n—No estoy segura —respondió Elena con curiosidad—. ¿Realmente venden recuerdos aquí?\n—Así es —explicó el vendedor—. Personas de todo el mundo vienen a dejar sus memorias. Algunos quieren olvidar un momento triste; otros, simplemente necesitan espacio para experiencias nuevas. Por ejemplo, este frasco azul contiene la sensación de ver el mar por primera vez. Es uno de nuestros productos más populares.\nElena observó el frasco. Dentro, una luz suave se movía como una ola.\n—¿Y qué pasa si alguien quiere recuperar un recuerdo que vendió? —preguntó ella.\n—Eso es más difícil —respondió el hombre seriamente—. Una vez que vendes una memoria, dejas de ser su dueño. Pero también aceptamos intercambios. Si tienes un sueño interesante que ya no necesites, puedes llevarte un recuerdo ajeno.\nElena recordó un sueño recurrente que tenía desde niña: una ciudad de cristal bajo el hielo. Era un sueño hermoso, pero ya no lo quería. Decidió que era el momento de dejarlo ir. El vendedor tomó un frasco vacío y le pidió a Elena que cerrara los ojos y se concentrara en la imagen de la ciudad. Después de unos segundos, una luz blanca llenó el recipiente.\n—Un intercambio justo —dijo el vendedor, entregándole a cambio un frasco pequeño de color dorado—. Este contiene la habilidad de hablar tres idiomas con fluidez durante una semana. Es una edición limitada.\nElena salió del mercado sintiéndose más ligera. Al regresar a la calle principal de la ciudad, los edificios modernos y el ruido de los autos parecían diferentes. Miró el frasco dorado en su mano y sonrió. No sabía si aquel lugar era real o una ilusión producida por el cansancio del trabajo, pero sentía que su mente estaba lista para crear nuevas historias. A veces, para avanzar, es necesario soltar lo que ya no nos pertenece y abrir espacio para lo inesperado."
+}

@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "titulo_historia": "语言分析",
+    "autor": "Usuario",
+    "fecha": "2026-02-08"
+  },
+  "titulo": "语言分析",
+  "conectores_logicos": [
+    {
+      "termino": "突然",
+      "explicacion": "表示叙述中突然或意外的变化。",
+      "ejemplo": "突然，混凝土墙壁消失了。"
+    },
+    {
+      "termino": "比如说",
+      "explicacion": "引入一个例子来说明某个想法。",
+      "ejemplo": "比如说，这个蓝色罐子里装着第一次看到大海的感觉。"
+    },
+    {
+      "termino": "但是",
+      "explicacion": "表达两个想法之间的对比或转折。",
+      "ejemplo": "那是个美丽的梦，但是她已经不想要它了。"
+    },
+    {
+      "termino": "之后",
+      "explicacion": "表示时间顺序，指某事在某个事件之后发生。",
+      "ejemplo": "几秒钟之后，一道白光充满了容器。"
+    },
+    {
+      "termino": "有时候",
+      "explicacion": "引入一个并非总是发生的概括或想法。",
+      "ejemplo": "有时候，为了前进，必须放下那些不再属于我们的东西。"
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "走着",
+      "explicacion": "过去进行时动词，描述过去持续进行的动作。",
+      "ejemplo": "埃琳娜正沿着一条狭窄的小巷走着。"
+    },
+    {
+      "termino": "消失了",
+      "explicacion": "简单过去时动词，表示过去完成的动作。",
+      "ejemplo": "混凝土墙壁消失了。"
+    },
+    {
+      "termino": "陈列着",
+      "explicacion": "过去进行时动词，描述过去习惯性或持续进行的动作。",
+      "ejemplo": "商贩们陈列着透明的罐子。"
+    },
+    {
+      "termino": "回答道",
+      "explicacion": "简单过去时动词，表示对话中一个具体的动作。",
+      "ejemplo": "“我不太确定，”埃琳娜好奇地回答道。"
+    },
+    {
+      "termino": "仔细观察着",
+      "explicacion": "简单过去时动词，表示仔细观看的动作。",
+      "ejemplo": "埃琳娜仔细观察着那个罐子。"
+    },
+    {
+      "termino": "想起了",
+      "explicacion": "简单过去时动词，表示将某事带入记忆的心理活动。",
+      "ejemplo": "埃琳娜想起了她从小就反复做的一个梦。"
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "狭窄的",
+      "explicacion": "描述宽度或空间小的东西。",
+      "ejemplo": "一条狭窄的小巷"
+    },
+    {
+      "termino": "透明的",
+      "explicacion": "指某物允许视线穿透，没有不透明性。",
+      "ejemplo": "透明的罐子"
+    },
+    {
+      "termino": "无可挑剔的",
+      "explicacion": "描述完美、无瑕疵或无污点的事物。",
+      "ejemplo": "一套无可挑剔的灰色西装"
+    },
+    {
+      "termino": "不寻常的",
+      "explicacion": "指不常见或显得奇怪的事物。",
+      "ejemplo": "他的眼睛里有一种不寻常的光芒"
+    },
+    {
+      "termino": "美丽的",
+      "explicacion": "表达视觉或感觉上的美感或愉悦品质。",
+      "ejemplo": "一个美丽的梦"
+    },
+    {
+      "termino": "轻松的",
+      "explicacion": "描述一种解脱或失重的感觉，无论是身体上还是情感上。",
+      "ejemplo": "感觉更轻松了"
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "小巷",
+      "explicacion": "狭窄的街道，通常位于建筑物之间。",
+      "ejemplo": "埃琳娜正沿着一条狭窄的小巷走着。"
+    },
+    {
+      "termino": "市场",
+      "explicacion": "买卖产品的地方。",
+      "ejemplo": "欢迎来到记忆市场。"
+    },
+    {
+      "termino": "记忆",
+      "explicacion": "过去的记忆或心理图像。",
+      "ejemplo": "被遗忘的记忆市场"
+    },
+    {
+      "termino": "罐子",
+      "explicacion": "玻璃或类似材料制成的容器，通常带盖子。",
+      "ejemplo": "商贩们陈列着透明的罐子。"
+    },
+    {
+      "termino": "商贩",
+      "explicacion": "一个穿着无可挑剔灰色西装的年轻男子说道。",
+      "ejemplo": ""
+    },
+    {
+      "termino": "梦",
+      "explicacion": "睡眠时发生的图像或思想，或强烈的愿望。",
+      "ejemplo": "埃琳娜想起了她反复做的一个梦。"
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "放手",
+      "explicacion": "放开或释放某物，尤指情感或记忆。",
+      "ejemplo": "她决定是时候放手了。"
+    },
+    {
+      "termino": "腾出空间",
+      "explicacion": "为新事物让出地方或允许其进入。",
+      "ejemplo": "为意想不到的事物腾出空间。"
+    },
+    {
+      "termino": "感觉更轻松",
+      "explicacion": "体验情感上的解脱或精神负担减轻。",
+      "ejemplo": "埃琳娜离开市场时感觉更轻松了。"
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "场景与氛围描述",
+      "explicacion": "使用详细的语言描绘地点并创造特定的氛围。",
+      "ejemplo": "她面前展开了一个被漂浮的小灯照亮的广场。"
+    },
+    {
+      "termino": "对话中的信息交流与提问",
+      "explicacion": "运用话轮转换来提问、回答和分享对话中的数据。",
+      "ejemplo": "“这里真的卖记忆吗？”“是的，”商贩解释道。"
+    },
+    {
+      "termino": "个人反思与结论的表达",
+      "explicacion": "传达总结经历的内在想法或寓意。",
+      "ejemplo": "有时候，为了前进，必须放下那些不再属于我们的东西。"
+    }
+  ],
+  "palabras_clave": [
+    "小巷",
+    "市场",
+    "记忆",
+    "罐子",
+    "商贩",
+    "回忆",
+    "梦",
+    "交换",
+    "能力",
+    "语言",
+    "流利",
+    "幻觉",
+    "疲惫",
+    "故事",
+    "意想不到",
+    "广场",
+    "灯光",
+    "货架",
+    "感觉",
+    "主人"
+  ],
+  "narrativa": "El Mercado de los Recuerdos Olvidados\nElena caminaba por un callejón estrecho que no aparecía en ninguna aplicación de mapas de su teléfono inteligente. De repente, las paredes de concreto desaparecieron y frente a ella se abrió una plaza iluminada por pequeñas luces flotantes. No era un mercado común. Aquí no se vendían frutas, ropa ni artículos electrónicos. En los estantes de cristal, los vendedores exhibían frascos transparentes que brillaban con diferentes intensidades.\n—Bienvenida al Mercado de los Recuerdos —dijo un hombre joven que vestía un traje gris impecable—. ¿Buscas algo específico o solo vienes a explorar?\nElena se acercó al mostrador. El hombre parecía un empleado de una oficina moderna, pero sus ojos tenían un brillo inusual.\n—No estoy segura —respondió Elena con curiosidad—. ¿Realmente venden recuerdos aquí?\n—Así es —explicó el vendedor—. Personas de todo el mundo vienen a dejar sus memorias. Algunos quieren olvidar un momento triste; otros, simplemente necesitan espacio para experiencias nuevas. Por ejemplo, este frasco azul contiene la sensación de ver el mar por primera vez. Es uno de nuestros productos más populares.\nElena observó el frasco. Dentro, una luz suave se movía como una ola.\n—¿Y qué pasa si alguien quiere recuperar un recuerdo que vendió? —preguntó ella.\n—Eso es más difícil —respondió el hombre seriamente—. Una vez que vendes una memoria, dejas de ser su dueño. Pero también aceptamos intercambios. Si tienes un sueño interesante que ya no necesites, puedes llevarte un recuerdo ajeno.\nElena recordó un sueño recurrente que tenía desde niña: una ciudad de cristal bajo el hielo. Era un sueño hermoso, pero ya no lo quería. Decidió que era el momento de dejarlo ir. El vendedor tomó un frasco vacío y le pidió a Elena que cerrara los ojos y se concentrara en la imagen de la ciudad. Después de unos segundos, una luz blanca llenó el recipiente.\n—Un intercambio justo —dijo el vendedor, entregándole a cambio un frasco pequeño de color dorado—. Este contiene la habilidad de hablar tres idiomas con fluidez durante una semana. Es una edición limitada.\nElena salió del mercado sintiéndose más ligera. Al regresar a la calle principal de la ciudad, los edificios modernos y el ruido de los autos parecían diferentes. Miró el frasco dorado en su mano y sonrió. No sabía si aquel lugar era real o una ilusión producida por el cansancio del trabajo, pero sentía que su mente estaba lista para crear nuevas historias. A veces, para avanzar, es necesario soltar lo que ya no nos pertenece y abrir espacio para lo inesperado."
+}

@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "titulo_historia": "تحليل لغوي",
+    "autor": "Usuario",
+    "fecha": "2026-02-08"
+  },
+  "titulo": "تحليل لغوي",
+  "conectores_logicos": [
+    {
+      "termino": "فجأة",
+      "explicacion": "بيّن تغيير مفاجئ أو غير متوقع في السرد.",
+      "ejemplo": "فجأة، اختفت جدران الخرسانة."
+    },
+    {
+      "termino": "على سبيل المثال",
+      "explicacion": "يقدّم مثالًا لتوضيح فكرة.",
+      "ejemplo": "على سبيل المثال، هذه القارورة الزرقاء تحتوي على إحساس رؤية البحر لأول مرة."
+    },
+    {
+      "termino": "لكن",
+      "explicacion": "يعبّر عن تناقض أو تعارض بين فكرتين.",
+      "ejemplo": "كان حلمًا جميلًا، لكنها لم تعد تريده."
+    },
+    {
+      "termino": "بعد",
+      "explicacion": "يشير إلى تسلسل زمني، ويبيّن حدوث شيء بعد حدث ما.",
+      "ejemplo": "بعد بضع ثوانٍ، ملأ ضوء أبيض الوعاء."
+    },
+    {
+      "termino": "أحيانًا",
+      "explicacion": "يقدّم تعميمًا أو فكرة لا تحدث دائمًا.",
+      "ejemplo": "أحيانًا، للتقدّم للأمام، من الضروري أن نترك ما لم يعد ملكًا لنا."
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "كانت تمشي",
+      "explicacion": "فعل في الماضي المستمر يصف فعلًا مستمرًا في الماضي.",
+      "ejemplo": "إلينا كانت تمشي في زقاق ضيق."
+    },
+    {
+      "termino": "اختفت",
+      "explicacion": "فعل في الماضي البسيط يشير إلى فعل اكتمل في الماضي.",
+      "ejemplo": "جدران الخرسانة اختفت."
+    },
+    {
+      "termino": "كانوا يعرضون",
+      "explicacion": "فعل في الماضي المستمر يصف فعلًا معتادًا أو مستمرًا في الماضي.",
+      "ejemplo": "الباعة كانوا يعرضون قوارير شفافة."
+    },
+    {
+      "termino": "ردّت",
+      "explicacion": "فعل في الماضي البسيط يشير إلى فعل لحظي في حوار.",
+      "ejemplo": "—لست متأكدة —ردّت إلينا بفضول."
+    },
+    {
+      "termino": "راقبت",
+      "explicacion": "فعل في الماضي البسيط يدلّ على فعل النظر بانتباه.",
+      "ejemplo": "إلينا راقبت القارورة."
+    },
+    {
+      "termino": "تذكّرت",
+      "explicacion": "فعل في الماضي البسيط يعبّر عن فعل ذهني لاستحضار شيء إلى الذاكرة.",
+      "ejemplo": "إلينا تذكّرت حلمًا متكررًا كانت تراه منذ طفولتها."
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "ضيّق",
+      "explicacion": "يصف شيئًا بقليل من العرض أو المساحة.",
+      "ejemplo": "زقاق ضيق"
+    },
+    {
+      "termino": "شفّاف",
+      "explicacion": "يشير إلى شيء يسمح بالرؤية من خلاله، دون عتامة.",
+      "ejemplo": "قوارير شفافة"
+    },
+    {
+      "termino": "أنيق/مُتْقَن",
+      "explicacion": "يصف شيئًا مثاليًا، بلا عيوب أو بقع.",
+      "ejemplo": "بدلة رمادية أنيقة"
+    },
+    {
+      "termino": "غير عادي",
+      "explicacion": "يشير إلى شيء ليس شائعًا أو يبدو غريبًا.",
+      "ejemplo": "عيناها كان لهما بريق غير عادي"
+    },
+    {
+      "termino": "جميل",
+      "explicacion": "يعبّر عن الجمال أو صفة مُرضية للنظر أو للشعور.",
+      "ejemplo": "حلم جميل"
+    },
+    {
+      "termino": "أخفّ",
+      "explicacion": "يصف إحساسًا بالراحة أو نقصان الوزن، سواء جسديًا أو عاطفيًا.",
+      "ejemplo": "تشعر بأنها أخفّ"
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "زقاق",
+      "explicacion": "شارع ضيق، عادة بين المباني.",
+      "ejemplo": "إلينا كانت تمشي في زقاق ضيق."
+    },
+    {
+      "termino": "سوق",
+      "explicacion": "مكان يُشترى ويُباع فيه المنتجات.",
+      "ejemplo": "مرحبًا بك في سوق الذكريات."
+    },
+    {
+      "termino": "ذكريات",
+      "explicacion": "ذكريات أو صور ذهنية من الماضي.",
+      "ejemplo": "سوق الذكريات المنسية."
+    },
+    {
+      "termino": "قوارير",
+      "explicacion": "أوعية من الزجاج أو ما شابه، عادةً بغطاء.",
+      "ejemplo": "الباعة كانوا يعرضون قوارير شفافة."
+    },
+    {
+      "termino": "بائع",
+      "explicacion": "شخص يعرض منتجات أو خدمات مقابل المال.",
+      "ejemplo": "قال شابّ يرتدي بدلة رمادية أنيقة."
+    },
+    {
+      "termino": "حلم",
+      "explicacion": "صور أو أفكار تحدث أثناء النوم، أو رغبة شديدة.",
+      "ejemplo": "إلينا تذكّرت حلمًا متكررًا."
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "تتركه يمضي / تتركه يروح",
+      "explicacion": "تترك أو تحرّر شيئًا، خاصة المشاعر أو الذكريات.",
+      "ejemplo": "قرّرت أن الوقت حان لتتركه يمضي."
+    },
+    {
+      "termino": "تفتح مجال / تخلّي مكان",
+      "explicacion": "تتيح مكانًا أو تسمح بدخول شيء جديد.",
+      "ejemplo": "تفتح مجالًا لما هو غير متوقّع."
+    },
+    {
+      "termino": "تحسّ أنها أخفّ",
+      "explicacion": "تشعر براحة عاطفية أو حمولة ذهنية أقل.",
+      "ejemplo": "خرجت إلينا من السوق وهي تحسّ أنها أخفّ."
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "وصف المشاهد والأجواء",
+      "explicacion": "يُستخدم لغة مفصّلة لرسم الأماكن وخلق جوّ معيّن.",
+      "ejemplo": "انفتحت أمامها ساحة مضاءة بمصابيح صغيرة طافية."
+    },
+    {
+      "termino": "تبادل المعلومات والأسئلة في حوار",
+      "explicacion": "يُستخدم تبادل الأدوار في الكلام للسؤال والردّ ومشاركة المعلومات في محادثة.",
+      "ejemplo": "—هل تبيعون ذكريات حقًا هنا؟ —أجل —شرح البائع."
+    },
+    {
+      "termino": "التعبير عن التأمّلات والاستنتاجات الشخصية",
+      "explicacion": "ينقل أفكارًا داخلية أو حِكَمًا تلخّص تجربة.",
+      "ejemplo": "أحيانًا، للتقدّم للأمام، من الضروري أن نترك ما لم يعد ملكًا لنا."
+    }
+  ],
+  "palabras_clave": [
+    "زقاق",
+    "سوق",
+    "ذكريات",
+    "قوارير",
+    "بائع",
+    "ذكريات",
+    "حلم",
+    "تبادل",
+    "مهارة",
+    "لغات",
+    "طلاقة",
+    "وهم",
+    "تعب",
+    "قصص",
+    "غير متوقّع",
+    "ساحة",
+    "أضواء",
+    "رفوف",
+    "إحساس",
+    "مالك"
+  ],
+  "narrativa": "El Mercado de los Recuerdos Olvidados\nElena caminaba por un callejón estrecho que no aparecía en ninguna aplicación de mapas de su teléfono inteligente. De repente, las paredes de concreto desaparecieron y frente a ella se abrió una plaza iluminada por pequeñas luces flotantes. No era un mercado común. Aquí no se vendían frutas, ropa ni artículos electrónicos. En los estantes de cristal, los vendedores exhibían frascos transparentes que brillaban con diferentes intensidades.\n—Bienvenida al Mercado de los Recuerdos —dijo un hombre joven que vestía un traje gris impecable—. ¿Buscas algo específico o solo vienes a explorar?\nElena se acercó al mostrador. El hombre parecía un empleado de una oficina moderna, pero sus ojos tenían un brillo inusual.\n—No estoy segura —respondió Elena con curiosidad—. ¿Realmente venden recuerdos aquí?\n—Así es —explicó el vendedor—. Personas de todo el mundo vienen a dejar sus memorias. Algunos quieren olvidar un momento triste; otros, simplemente necesitan espacio para experiencias nuevas. Por ejemplo, este frasco azul contiene la sensación de ver el mar por primera vez. Es uno de nuestros productos más populares.\nElena observó el frasco. Dentro, una luz suave se movía como una ola.\n—¿Y qué pasa si alguien quiere recuperar un recuerdo que vendió? —preguntó ella.\n—Eso es más difícil —respondió el hombre seriamente—. Una vez que vendes una memoria, dejas de ser su dueño. Pero también aceptamos intercambios. Si tienes un sueño interesante que ya no necesites, puedes llevarte un recuerdo ajeno.\nElena recordó un sueño recurrente que tenía desde niña: una ciudad de cristal bajo el hielo. Era un sueño hermoso, pero ya no lo quería. Decidió que era el momento de dejarlo ir. El vendedor tomó un frasco vacío y le pidió a Elena que cerrara los ojos y se concentrara en la imagen de la ciudad. Después de unos segundos, una luz blanca llenó el recipiente.\n—Un intercambio justo —dijo el vendedor, entregándole a cambio un frasco pequeño de color dorado—. Este contiene la habilidad de hablar tres idiomas con fluidez durante una semana. Es una edición limitada.\nElena salió del mercado sintiéndose más ligera. Al regresar a la calle principal de la ciudad, los edificios modernos y el ruido de los autos parecían diferentes. Miró el frasco dorado en su mano y sonrió. No sabía si aquel lugar era real o una ilusión producida por el cansancio del trabajo, pero sentía que su mente estaba lista para crear nuevas historias. A veces, para avanzar, es necesario soltar lo que ya no nos pertenece y abrir espacio para lo inesperado."
+}

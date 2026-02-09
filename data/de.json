@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "titulo_historia": "Sprachanalyse",
+    "autor": "Usuario",
+    "fecha": "2026-02-08"
+  },
+  "titulo": "Sprachanalyse",
+  "conectores_logicos": [
+    {
+      "termino": "Plötzlich",
+      "explicacion": "Zeigt eine plötzliche oder unerwartete Veränderung in der Erzählung an.",
+      "ejemplo": "Plötzlich verschwanden die Betonwände."
+    },
+    {
+      "termino": "Zum Beispiel",
+      "explicacion": "Führt ein Beispiel ein, um eine Idee zu veranschaulichen.",
+      "ejemplo": "Zum Beispiel enthält dieses blaue Gefühl das Gefühl, zum ersten Mal das Meer zu sehen."
+    },
+    {
+      "termino": "Aber",
+      "explicacion": "Drückt einen Kontrast oder Gegensatz zwischen zwei Ideen aus.",
+      "ejemplo": "Es war ein schöner Traum, aber sie wollte ihn nicht mehr."
+    },
+    {
+      "termino": "Nachdem",
+      "explicacion": "Zeigt eine zeitliche Abfolge an, dass etwas nach einem Ereignis passiert.",
+      "ejemplo": "Nach ein paar Sekunden füllte ein weißes Licht den Behälter."
+    },
+    {
+      "termino": "Manchmal",
+      "explicacion": "Führt eine Verallgemeinerung oder eine Idee ein, die nicht immer eintritt.",
+      "ejemplo": "Manchmal muss man loslassen, was uns nicht mehr gehört, um voranzukommen."
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "ging",
+      "explicacion": "Verb im Präteritum, das eine fortlaufende Handlung in der Vergangenheit beschreibt.",
+      "ejemplo": "Elena ging durch eine enge Gasse."
+    },
+    {
+      "termino": "verschwanden",
+      "explicacion": "Verb im Präteritum, das eine abgeschlossene Handlung in der Vergangenheit anzeigt.",
+      "ejemplo": "die Betonwände verschwanden."
+    },
+    {
+      "termino": "zeigten",
+      "explicacion": "Verb im Präteritum, das eine gewohnheitsmäßige oder fortlaufende Handlung in der Vergangenheit beschreibt.",
+      "ejemplo": "die Verkäufer zeigten durchsichtige Gläser."
+    },
+    {
+      "termino": "antwortete",
+      "explicacion": "Verb im Präteritum, das eine punktuelle Handlung in einem Dialog anzeigt.",
+      "ejemplo": "—Ich bin mir nicht sicher —antwortete Elena neugierig."
+    },
+    {
+      "termino": "betrachtete",
+      "explicacion": "Verb im Präteritum, das eine aufmerksame Betrachtung bezeichnet.",
+      "ejemplo": "Elena betrachtete das Glas."
+    },
+    {
+      "termino": "erinnerte sich",
+      "explicacion": "Verb im Perfekt, das eine mentale Handlung des Erinnerns ausdrückt.",
+      "ejemplo": "Elena erinnerte sich an einen wiederkehrenden Traum, den sie seit ihrer Kindheit hatte."
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "eng",
+      "explicacion": "Beschreibt etwas mit wenig Breite oder Platz.",
+      "ejemplo": "eine enge Gasse"
+    },
+    {
+      "termino": "durchsichtig",
+      "explicacion": "Zeigt an, dass man durch etwas hindurchsehen kann, ohne Undurchsichtigkeit.",
+      "ejemplo": "durchsichtige Gläser"
+    },
+    {
+      "termino": "makellos",
+      "explicacion": "Beschreibt etwas Perfektes, ohne Fehler oder Flecken.",
+      "ejemplo": "ein makelloser grauer Anzug"
+    },
+    {
+      "termino": "ungewöhnlich",
+      "explicacion": "Bezieht sich auf etwas, das nicht üblich oder seltsam ist.",
+      "ejemplo": "seine Augen hatten einen ungewöhnlichen Glanz"
+    },
+    {
+      "termino": "schön",
+      "explicacion": "Drückt Schönheit oder eine angenehme Qualität für das Auge oder das Gefühl aus.",
+      "ejemplo": "ein schöner Traum"
+    },
+    {
+      "termino": "leichter",
+      "explicacion": "Beschreibt ein Gefühl der Erleichterung oder des fehlenden Gewichts, sowohl körperlich als auch emotional.",
+      "ejemplo": "sie fühlte sich leichter"
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "Gasse",
+      "explicacion": "Schmale Straße, meist zwischen Gebäuden.",
+      "ejemplo": "Elena ging durch eine enge Gasse."
+    },
+    {
+      "termino": "Markt",
+      "explicacion": "Ort, an dem Produkte gekauft und verkauft werden.",
+      "ejemplo": "Willkommen auf dem Markt der Erinnerungen."
+    },
+    {
+      "termino": "Erinnerungen",
+      "explicacion": "Erinnerungen oder mentale Bilder aus der Vergangenheit.",
+      "ejemplo": "Der Markt der vergessenen Erinnerungen."
+    },
+    {
+      "termino": "Gläser",
+      "explicacion": "Behälter aus Glas oder ähnlichem, meist mit Deckel.",
+      "ejemplo": "die Verkäufer zeigten durchsichtige Gläser."
+    },
+    {
+      "termino": "Verkäufer",
+      "explicacion": "Person, die Produkte oder Dienstleistungen gegen Geld anbietet.",
+      "ejemplo": "sagte ein junger Mann, der einen makellosen grauen Anzug trug."
+    },
+    {
+      "termino": "Traum",
+      "explicacion": "Bilder oder Gedanken, die während des Schlafens auftreten, oder ein intensiver Wunsch.",
+      "ejemplo": "Elena erinnerte sich an einen wiederkehrenden Traum."
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "loslassen",
+      "explicacion": "Etwas freigeben oder loslassen, besonders Emotionen oder Erinnerungen.",
+      "ejemplo": "Sie entschied, dass es Zeit war, ihn loszulassen."
+    },
+    {
+      "termino": "Platz machen",
+      "explicacion": "Platz schaffen oder etwas Neuem Einlass gewähren.",
+      "ejemplo": "Platz für das Unerwartete machen."
+    },
+    {
+      "termino": "sich leichter fühlen",
+      "explicacion": "Emotionale Erleichterung oder weniger mentale Belastung erfahren.",
+      "ejemplo": "Elena verließ den Markt und fühlte sich leichter."
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "Beschreibung von Szenarien und Atmosphären",
+      "explicacion": "Detaillierte Sprache wird verwendet, um Orte zu malen und eine spezifische Stimmung zu erzeugen.",
+      "ejemplo": "vor ihr öffnete sich ein Platz, der von kleinen schwebenden Lichtern erleuchtet war."
+    },
+    {
+      "termino": "Informationsaustausch und Fragen in einem Dialog",
+      "explicacion": "Es werden Sprechwechsel genutzt, um in einem Gespräch zu fragen, zu antworten und Informationen auszutauschen.",
+      "ejemplo": "—Verkaufen Sie hier wirklich Erinnerungen? —Genau so ist es —erklärte der Verkäufer."
+    },
+    {
+      "termino": "Ausdruck persönlicher Reflexionen und Schlussfolgerungen",
+      "explicacion": "Innere Gedanken oder Lehren werden vermittelt, die eine Erfahrung zusammenfassen.",
+      "ejemplo": "Manchmal muss man loslassen, was uns nicht mehr gehört, um voranzukommen."
+    }
+  ],
+  "palabras_clave": [
+    "Gasse",
+    "Markt",
+    "Erinnerungen",
+    "Gläser",
+    "Verkäufer",
+    "Erinnerungen",
+    "Traum",
+    "Tausch",
+    "Fähigkeit",
+    "Sprachen",
+    "Flüssigkeit",
+    "Illusion",
+    "Müdigkeit",
+    "Geschichten",
+    "Unerwartetes",
+    "Platz",
+    "Lichter",
+    "Regale",
+    "Gefühl",
+    "Besitzer"
+  ],
+  "narrativa": "El Mercado de los Recuerdos Olvidados\nElena caminaba por un callejón estrecho que no aparecía en ninguna aplicación de mapas de su teléfono inteligente. De repente, las paredes de concreto desaparecieron y frente a ella se abrió una plaza iluminada por pequeñas luces flotantes. No era un mercado común. Aquí no se vendían frutas, ropa ni artículos electrónicos. En los estantes de cristal, los vendedores exhibían frascos transparentes que brillaban con diferentes intensidades.\n—Bienvenida al Mercado de los Recuerdos —dijo un hombre joven que vestía un traje gris impecable—. ¿Buscas algo específico o solo vienes a explorar?\nElena se acercó al mostrador. El hombre parecía un empleado de una oficina moderna, pero sus ojos tenían un brillo inusual.\n—No estoy segura —respondió Elena con curiosidad—. ¿Realmente venden recuerdos aquí?\n—Así es —explicó el vendedor—. Personas de todo el mundo vienen a dejar sus memorias. Algunos quieren olvidar un momento triste; otros, simplemente necesitan espacio para experiencias nuevas. Por ejemplo, este frasco azul contiene la sensación de ver el mar por primera vez. Es uno de nuestros productos más populares.\nElena observó el frasco. Dentro, una luz suave se movía como una ola.\n—¿Y qué pasa si alguien quiere recuperar un recuerdo que vendió? —preguntó ella.\n—Eso es más difícil —respondió el hombre seriamente—. Una vez que vendes una memoria, dejas de ser su dueño. Pero también aceptamos intercambios. Si tienes un sueño interesante que ya no necesites, puedes llevarte un recuerdo ajeno.\nElena recordó un sueño recurrente que tenía desde niña: una ciudad de cristal bajo el hielo. Era un sueño hermoso, pero ya no lo quería. Decidió que era el momento de dejarlo ir. El vendedor tomó un frasco vacío y le pidió a Elena que cerrara los ojos y se concentrara en la imagen de la ciudad. Después de unos segundos, una luz blanca llenó el recipiente.\n—Un intercambio justo —dijo el vendedor, entregándole a cambio un frasco pequeño de color dorado—. Este contiene la habilidad de hablar tres idiomas con fluidez durante una semana. Es una edición limitada.\nElena salió del mercado sintiéndose más ligera. Al regresar a la calle principal de la ciudad, los edificios modernos y el ruido de los autos parecían diferentes. Miró el frasco dorado en su mano y sonrió. No sabía si aquel lugar era real o una ilusión producida por el cansancio del trabajo, pero sentía que su mente estaba lista para crear nuevas historias. A veces, para avanzar, es necesario soltar lo que ya no nos pertenece y abrir espacio para lo inesperado."
+}

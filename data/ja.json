@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "titulo_historia": "言語分析",
+    "autor": "Usuario",
+    "fecha": "2026-02-08"
+  },
+  "titulo": "言語分析",
+  "conectores_logicos": [
+    {
+      "termino": "突然",
+      "explicacion": "物語の中で、急な変化や予期せぬ出来事を示します。",
+      "ejemplo": "突然、コンクリートの壁が消えた。"
+    },
+    {
+      "termino": "例えば",
+      "explicacion": "ある考えを説明するための例を紹介します。",
+      "ejemplo": "例えば、この青い瓶には、初めて海を見たときの感覚が入っているんだ。"
+    },
+    {
+      "termino": "でも",
+      "explicacion": "二つの考えの間の対比や反対を表します。",
+      "ejemplo": "それは美しい夢だったけど、もう欲しくなかった。"
+    },
+    {
+      "termino": "～した後で",
+      "explicacion": "時間的な順序を示し、ある出来事の後に何かが起こることを表します。",
+      "ejemplo": "数秒後、白い光が容器を満たした。"
+    },
+    {
+      "termino": "時々",
+      "explicacion": "常に起こるわけではない、一般的なことや考えを紹介します。",
+      "ejemplo": "時々、前に進むためには、もう自分に属さないものを手放す必要があるんだ。"
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "歩いていた",
+      "explicacion": "過去において継続的だった行動を描写する、過去進行形の動詞です。",
+      "ejemplo": "エレナは狭い路地を歩いていた。"
+    },
+    {
+      "termino": "消えた",
+      "explicacion": "過去において完了した行動を示す、過去形の動詞です。",
+      "ejemplo": "コンクリートの壁が消えた。"
+    },
+    {
+      "termino": "並べていた",
+      "explicacion": "過去において習慣的または継続的だった行動を描写する、過去進行形の動詞です。",
+      "ejemplo": "売り手たちは透明な瓶を並べていた。"
+    },
+    {
+      "termino": "答えた",
+      "explicacion": "会話の中での一回きりの行動を示す、過去形の動詞です。",
+      "ejemplo": "「よくわからないな」とエレナは好奇心を持って答えた。"
+    },
+    {
+      "termino": "じっと見た",
+      "explicacion": "注意深く見る行動を表す、過去形の動詞です。",
+      "ejemplo": "エレナは瓶をじっと見た。"
+    },
+    {
+      "termino": "思い出した",
+      "explicacion": "何かを記憶に呼び起こすという心的行動を表す、過去形の動詞です。",
+      "ejemplo": "エレナは子供の頃から繰り返し見ていた夢を思い出した。"
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "狭い",
+      "explicacion": "幅やスペースが少ないことを表します。",
+      "ejemplo": "狭い路地"
+    },
+    {
+      "termino": "透明な",
+      "explicacion": "向こう側が見える、不透明でないことを示します。",
+      "ejemplo": "透明な瓶"
+    },
+    {
+      "termino": "完璧な",
+      "explicacion": "欠点や汚れのない、完璧なものを描写します。",
+      "ejemplo": "完璧なグレーのスーツ"
+    },
+    {
+      "termino": "普通じゃない",
+      "explicacion": "普通ではない、奇妙なものを指します。",
+      "ejemplo": "彼の目には普通じゃない輝きがあった。"
+    },
+    {
+      "termino": "美しい",
+      "explicacion": "視覚的または感情的に美しい、心地よい性質を表します。",
+      "ejemplo": "美しい夢"
+    },
+    {
+      "termino": "軽くなった",
+      "explicacion": "身体的または感情的な重さのなさ、安心感を描写します。",
+      "ejemplo": "より軽くなったように感じた"
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "路地",
+      "explicacion": "通常、建物の間にある狭い道。",
+      "ejemplo": "エレナは狭い路地を歩いていた。"
+    },
+    {
+      "termino": "市場",
+      "explicacion": "商品が売買される場所。",
+      "ejemplo": "思い出の市場へようこそ。"
+    },
+    {
+      "termino": "思い出",
+      "explicacion": "過去の記憶や心の中のイメージ。",
+      "ejemplo": "忘れられた思い出の市場"
+    },
+    {
+      "termino": "瓶",
+      "explicacion": "通常蓋がついた、ガラスなどの容器。",
+      "ejemplo": "売り手たちは透明な瓶を並べていた。"
+    },
+    {
+      "termino": "売り手",
+      "explicacion": "商品やサービスを対価と引き換えに提供する人。",
+      "ejemplo": "完璧なグレーのスーツを着た若い男性が言った。"
+    },
+    {
+      "termino": "夢",
+      "explicacion": "睡眠中に起こるイメージや思考、または強い願望。",
+      "ejemplo": "エレナは繰り返し見ていた夢を思い出した。"
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "手放す",
+      "explicacion": "特に感情や思い出を、解放したり、離したりすること。",
+      "ejemplo": "それを手放す時が来たと決めた。"
+    },
+    {
+      "termino": "スペースを作る",
+      "explicacion": "新しいもののための場所を作ったり、入ることを許したりすること。",
+      "ejemplo": "予期せぬもののためにスペースを作る。"
+    },
+    {
+      "termino": "気持ちが軽くなる",
+      "explicacion": "感情的な安心感や、心の負担が減ることを経験すること。",
+      "ejemplo": "エレナは市場を出て、気持ちが軽くなったように感じた。"
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "場面や雰囲気の描写",
+      "explicacion": "場所を描き、特定の雰囲気を作り出すために、詳細な言葉が使われます。",
+      "ejemplo": "彼女の前に、小さな浮遊する光で照らされた広場が開けた。"
+    },
+    {
+      "termino": "対話における情報交換と質問",
+      "explicacion": "会話の中で、質問し、答え、情報を共有するために話者交代が使われます。",
+      "ejemplo": "「ここで本当に思い出を売ってるの？」「その通りです」と売り手は説明した。"
+    },
+    {
+      "termino": "個人的な考察や結論の表現",
+      "explicacion": "内的な考えや、経験をまとめる教訓が伝えられます。",
+      "ejemplo": "時々、前に進むためには、もう自分に属さないものを手放す必要があるんだ。"
+    }
+  ],
+  "palabras_clave": [
+    "路地",
+    "市場",
+    "思い出",
+    "瓶",
+    "売り手",
+    "記憶",
+    "夢",
+    "交換",
+    "能力",
+    "言語",
+    "流暢さ",
+    "幻想",
+    "疲労",
+    "物語",
+    "予期せぬもの",
+    "広場",
+    "光",
+    "棚",
+    "感覚",
+    "持ち主"
+  ],
+  "narrativa": "El Mercado de los Recuerdos Olvidados\nElena caminaba por un callejón estrecho que no aparecía en ninguna aplicación de mapas de su teléfono inteligente. De repente, las paredes de concreto desaparecieron y frente a ella se abrió una plaza iluminada por pequeñas luces flotantes. No era un mercado común. Aquí no se vendían frutas, ropa ni artículos electrónicos. En los estantes de cristal, los vendedores exhibían frascos transparentes que brillaban con diferentes intensidades.\n—Bienvenida al Mercado de los Recuerdos —dijo un hombre joven que vestía un traje gris impecable—. ¿Buscas algo específico o solo vienes a explorar?\nElena se acercó al mostrador. El hombre parecía un empleado de una oficina moderna, pero sus ojos tenían un brillo inusual.\n—No estoy segura —respondió Elena con curiosidad—. ¿Realmente venden recuerdos aquí?\n—Así es —explicó el vendedor—. Personas de todo el mundo vienen a dejar sus memorias. Algunos quieren olvidar un momento triste; otros, simplemente necesitan espacio para experiencias nuevas. Por ejemplo, este frasco azul contiene la sensación de ver el mar por primera vez. Es uno de nuestros productos más populares.\nElena observó el frasco. Dentro, una luz suave se movía como una ola.\n—¿Y qué pasa si alguien quiere recuperar un recuerdo que vendió? —preguntó ella.\n—Eso es más difícil —respondió el hombre seriamente—. Una vez que vendes una memoria, dejas de ser su dueño. Pero también aceptamos intercambios. Si tienes un sueño interesante que ya no necesites, puedes llevarte un recuerdo ajeno.\nElena recordó un sueño recurrente que tenía desde niña: una ciudad de cristal bajo el hielo. Era un sueño hermoso, pero ya no lo quería. Decidió que era el momento de dejarlo ir. El vendedor tomó un frasco vacío y le pidió a Elena que cerrara los ojos y se concentrara en la imagen de la ciudad. Después de unos segundos, una luz blanca llenó el recipiente.\n—Un intercambio justo —dijo el vendedor, entregándole a cambio un frasco pequeño de color dorado—. Este contiene la habilidad de hablar tres idiomas con fluidez durante una semana. Es una edición limitada.\nElena salió del mercado sintiéndose más ligera. Al regresar a la calle principal de la ciudad, los edificios modernos y el ruido de los autos parecían diferentes. Miró el frasco dorado en su mano y sonrió. No sabía si aquel lugar era real o una ilusión producida por el cansancio del trabajo, pero sentía que su mente estaba lista para crear nuevas historias. A veces, para avanzar, es necesario soltar lo que ya no nos pertenece y abrir espacio para lo inesperado."
+}
